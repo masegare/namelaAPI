@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Namelatseleng.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c4ec2dfb3f6ad67a562cde2831aa3ad12719669d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Namelatseleng.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Namelatseleng.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
